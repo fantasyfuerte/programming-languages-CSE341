@@ -15,3 +15,8 @@ fun sort_pair (pr: int*int) =
   if (#1 pr) < (#2 pr)
   then pr
   else (#2 pr, #1 pr)
+
+val x1 = (7,(true, 9)) (* int * (bool*int) *)
+val x2 = #1 (#2 x1) (* bool *)
+val x3 = (#2 x1) (* bool*int *)
+val x4 = ((3,5),((4,8)(0,0))) (* (int*int)*((int*int)*(int*int)) *)
