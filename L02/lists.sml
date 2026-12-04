@@ -37,4 +37,4 @@ fun seconds (xs: (int*int) list) =
   else #2 (hd xs) :: seconds(tl xs)
 
 fun sum_pair_list2 (xs : (int*int) list) =
-  (sum_list (firsts xs)) + (sum_list (secons xs))
+  (sum_list (firsts xs)) + (sum_list (seconds xs))
