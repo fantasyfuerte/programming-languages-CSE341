@@ -6,4 +6,11 @@ fun zip3 lists =
      | (hd1::tl1,hd2::tl2,hd3::tl3) => (hd1,hd2,hd3)::zip3(tl1,tl2,tl3)
      | _ => raise ListLengthMismatch
 
-
+fun unzip3 triples =
+  case triples of
+       []=>([],[],[])
+     | (a,b,c)::t1 =>
+         let val (l1,l2,l3) = unzip3 t1
+         in
+           (a::l1,b::l2,c::l3)
+         end
