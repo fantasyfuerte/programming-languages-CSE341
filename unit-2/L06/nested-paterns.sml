@@ -24,3 +24,7 @@ fun fact n =
     aux(n,1)
   end
 
+fun len xs =
+  case xs of
+       []=> 0
+     | h::t => 1 + len t
