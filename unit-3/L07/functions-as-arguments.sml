@@ -6,3 +6,6 @@ fun n_times (f,n,x) =
 fun double x = x * 2
 
 fun double_n_times(n,x) = n_times(double,n,x)
+
+fun triple_n_times(n, x) =
+  n_times((fn y => 3*y), n ,x)
