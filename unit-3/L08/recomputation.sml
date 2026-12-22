@@ -13,3 +13,8 @@ fun sllShorterThan2 (xs,s) =
   let val i = String.size s
   in filter(fn x=>String.size x < i, xs) 
   end
+
+fun fold(f,acc,xs) =
+  case xs of
+       []    => acc
+     | x::xs => fold(f,f(acc,x),xs)
