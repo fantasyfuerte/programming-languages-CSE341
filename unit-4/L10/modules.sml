@@ -1,4 +1,11 @@
-structure MyMathLib =
+signature MATHLIB = 
+sig
+  val fact : int -> int
+  val half_pi : real
+  val doubler : int -> int
+end
+
+structure MyMathLib :> MATHLIB =
 struct
   fun fact x =
     if x = 0
