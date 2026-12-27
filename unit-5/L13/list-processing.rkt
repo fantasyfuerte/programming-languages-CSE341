@@ -4,3 +4,8 @@
   (if (null? xs)
       0
       (+ (car xs) (sum (cdr xs)))))
+
+(define (my-append xs ys)
+  (if (null? xs)
+      ys
+      (cons (car xs) (my-append (cdr xs) ys))))
