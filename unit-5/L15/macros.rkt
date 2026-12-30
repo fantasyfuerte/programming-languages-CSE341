@@ -20,7 +20,6 @@
              (set-mcdr! p ((mcdr p)))
              (mcdr p))))
 
-(f (my-delay (lambda () e)))
+(define (f p) (my-force p))
 
-(define (f p)
-  (... (my-force p) ...))
+
