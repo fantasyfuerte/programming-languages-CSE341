@@ -9,3 +9,10 @@
   (if (null? xs)
       ys
       (cons (car xs) (my-append (cdr xs) ys))))
+
+(define (my-map f xs)
+  (if (null? xs)
+      xs
+      (cons (f (car xs)) (my-map f (cdr xs)))))
+
+(my-map (lambda (x) (add1 x)) '(1 2 3))
