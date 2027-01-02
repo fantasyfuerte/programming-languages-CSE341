@@ -1,5 +1,7 @@
 #lang racket
 
+(provide (all-defined-out))
+
 (define powers-of-two
   (letrec ([next-thunk (lambda (x) (cons x (lambda () (next-thunk (* x 2)))))])
     (lambda () (next-thunk 1))))
